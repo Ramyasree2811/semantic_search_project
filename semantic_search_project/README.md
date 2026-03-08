@@ -32,14 +32,19 @@ This project implements a **lightweight semantic search system** using the [20 N
 
 
 semantic_search_project/
-│
-├── dataset.py # Load 20 Newsgroups dataset
-├── embedding.py # Convert text to embeddings
-├── clustering.py # Fuzzy clustering of embeddings
-├── cache.py # Semantic cache implementation
-├── api.py # FastAPI service
-├── requirements.txt # Python dependencies
-└── README.md # Project documentation
+ dataset.py # Load 20 Newsgroups dataset,
+ 
+ embedding.py # Convert text to embeddings,
+ 
+ clustering.py # Fuzzy clustering of embeddings,
+ 
+ cache.py # Semantic cache implementation,
+ 
+ api.py # FastAPI service,
+ 
+ requirements.txt # Python dependencies,
+ 
+ README.md # Project documentation
 
 
 ---
@@ -110,3 +115,4 @@ Dataset
 ~20,000 news articles across 20 topics.
 
 Preprocessing removes headers, footers, and noisy text to improve semantic embeddings.
+
